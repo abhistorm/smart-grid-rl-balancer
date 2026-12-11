@@ -1,0 +1,37 @@
+{
+  "note": "All data synthetic. Evaluation seed 42, 30 days hourly.",
+  "training_episodes": 1500,
+  "days_per_episode": 14,
+  "q_learning": {
+    "name": "Q-learning",
+    "total_cost_usd": 316.96755964179454,
+    "cost_per_day_usd": 10.56558532139315,
+    "grid_import_kwh": 1604.3340615439097,
+    "grid_export_kwh": 302.86530438828066,
+    "peak_import_kw": 6.0,
+    "unmet_demand_kwh": 2.623172748022334,
+    "unmet_pct_of_demand": 0.07906124292496622,
+    "renewable_utilisation_pct": 85.59829050795574,
+    "curtailed_kwh": 3.574798545610278,
+    "battery_cycles": 35.67298336031317,
+    "co2_kg": 1123.0338430807367,
+    "final_soc_pct": 10.0
+  },
+  "rule_based": {
+    "name": "Rule-based",
+    "total_cost_usd": 374.0589638915333,
+    "cost_per_day_usd": 12.468632129717777,
+    "grid_import_kwh": 1299.1326850723342,
+    "grid_export_kwh": 89.46327717122408,
+    "peak_import_kw": 6.0,
+    "unmet_demand_kwh": 6.791848584233183,
+    "unmet_pct_of_demand": 0.2047032515233631,
+    "renewable_utilisation_pct": 95.79551071909097,
+    "curtailed_kwh": 0.0,
+    "battery_cycles": 10.500000000000002,
+    "co2_kg": 909.3928795506339,
+    "final_soc_pct": 10.0
+  },
+  "cost_saved_usd": 57.09140424973879,
+  "cost_saved_pct": 15.262675075551378
+}
